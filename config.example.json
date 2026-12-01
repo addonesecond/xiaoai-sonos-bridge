@@ -1,0 +1,31 @@
+{
+  "sonos_room": "客厅",
+  "volume": 20,
+  "music_dir": "/Users/story/Music",
+  "stream_host": "",
+  "aliases": {
+    "渡口蔡琴": "渡口"
+  },
+  "webhook": {
+    "host": "0.0.0.0",
+    "port": 8123,
+    "token": "请改成一段随机字符串"
+  },
+  "xiaomi": {
+    "poll_seconds": 1.5,
+    "require_keyword": "sonos",
+    "device_id": "",
+    "device_name": "",
+    "device_index": null,
+    "trigger_device_id": "",
+    "use_conversation_poll": false,
+    "use_conversation_query": true,
+    "use_xiaoai_playlist": true
+  },
+  "online_music": {
+    "enabled": true,
+    "provider": "apple",
+    "limit": 4
+  },
+  "xiaoai_audio_map": {}
+}
